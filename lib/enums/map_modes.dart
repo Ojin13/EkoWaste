@@ -1,0 +1,1 @@
+enum MapModes { addingDump, browsing }

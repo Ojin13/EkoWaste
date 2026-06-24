@@ -1,0 +1,4 @@
+enum SnackbarTypes {
+  error,
+  success,
+}
